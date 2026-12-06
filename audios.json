@@ -1,0 +1,211 @@
+[
+  {
+    "id": "compositor-1",
+    "compositor": "Bach",
+    "obra": "Badinerie",
+    "archivo": "fragmentos/01-bach.mp3",
+    "interprete": "European Archive / Musopen",
+    "licencia": "CC0 1.0",
+    "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Bach%2C_Johann_Sebastian_-_Suite_No.2_in_B_Minor_-_X._Badinerie.ogg",
+    "modificaciones": "Recorte, normalización de volumen, fundidos breves y conversión MP3."
+  },
+  {
+    "id": "compositor-2",
+    "compositor": "Vivaldi",
+    "obra": "El verano – Presto",
+    "archivo": "fragmentos/02-vivaldi.mp3",
+    "interprete": "Modena Chamber Orchestra / Musopen (según ficha; etiqueta original difiere)",
+    "licencia": "PDM 1.0",
+    "licencia_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "fuente": "https://commons.wikimedia.org/wiki/File:The_Modena_Chamber_Orchestra_-_Vivaldi%27s_Summer%2C_RV_315_-_III._Presto.ogg",
+    "modificaciones": "Recorte, normalización de volumen, fundidos breves y conversión MP3."
+  },
+  {
+    "id": "compositor-3",
+    "compositor": "Händel",
+    "obra": "Aleluya",
+    "archivo": "fragmentos/03-handel.mp3",
+    "interprete": "National Chorus of Korea / Yun Eui-jung (según ficha; etiqueta original difiere)",
+    "licencia": "CC BY 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/3.0/",
+    "fuente": "https://commons.wikimedia.org/wiki/File:The_National_Chorus_of_Korea_-_Handel%27s_Messiah%2C_HWV_56_-_XLIV._Hallelujah.ogg",
+    "modificaciones": "Recorte, normalización de volumen, fundidos breves y conversión MP3."
+  },
+  {
+    "id": "compositor-4",
+    "compositor": "Pachelbel",
+    "obra": "Canon",
+    "archivo": "fragmentos/04-pachelbel.mp3",
+    "interprete": "Flopinot2012",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Canon_de_Pachelbel.ogg",
+    "modificaciones": "Recorte, normalización de volumen, fundidos breves y conversión MP3."
+  },
+  {
+    "id": "compositor-5",
+    "compositor": "Mozart",
+    "obra": "Pequeña serenata nocturna",
+    "archivo": "fragmentos/05-mozart.mp3",
+    "interprete": "Advent Chamber Orchestra / Roxanna Pavel Goldstein",
+    "licencia": "CC BY-SA 2.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Mozart_-_Eine_kleine_Nachtmusik_-_1._Allegro.ogg",
+    "modificaciones": "Recorte, normalización de volumen, fundidos breves y conversión MP3."
+  },
+  {
+    "id": "compositor-6",
+    "compositor": "Beethoven",
+    "obra": "Sinfonía n.º 9 – tema de la alegría",
+    "archivo": "fragmentos/06-beethoven.mp3",
+    "interprete": "Papalin",
+    "licencia": "CC BY-SA 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "fuente": "https://commons.wikimedia.org/wiki/File:PMLP01607-Symphony_No.9%2C_Op.125_%28Beethoven%2C_Ludwig_van%29%2C_IV_Presto.ogg",
+    "modificaciones": "Recorte, normalización de volumen, fundidos breves y conversión MP3."
+  },
+  {
+    "id": "compositor-7",
+    "compositor": "Chopin",
+    "obra": "Polonesa heroica",
+    "archivo": "fragmentos/07-chopin.mp3",
+    "interprete": "Giorgi Latsabidze",
+    "licencia": "Dominio público por cesión",
+    "licencia_url": "https://commons.wikimedia.org/wiki/File:Chopin_-_Polonaise_Op._53.oga",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Chopin_-_Polonaise_Op._53.oga",
+    "modificaciones": "Recorte, normalización de volumen, fundidos breves y conversión MP3."
+  },
+  {
+    "id": "compositor-8",
+    "compositor": "Wagner",
+    "obra": "Cabalgata de las valquirias",
+    "archivo": "fragmentos/08-wagner.mp3",
+    "interprete": "Ulm Philharmonic / James Allen Gähres",
+    "licencia": "EFF OAL 1.0",
+    "licencia_url": "https://commons.wikimedia.org/wiki/File:Richard_Wagner_-_The_Valkyrie_-_Ride_of_the_Valkyries.ogg",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Richard_Wagner_-_The_Valkyrie_-_Ride_of_the_Valkyries.ogg",
+    "modificaciones": "Recorte, normalización de volumen, fundidos breves y conversión MP3."
+  },
+  {
+    "id": "compositor-9",
+    "compositor": "Chaikovski",
+    "obra": "El lago de los cisnes",
+    "archivo": "fragmentos/09-chaikovski.mp3",
+    "interprete": "London Philharmonic Orchestra / John Barbirolli (1933)",
+    "licencia": "Dominio público (grabación histórica, UE)",
+    "licencia_url": "https://commons.wikimedia.org/wiki/File:Tchaikovsky_Swan_Lake_Op.20_No.10._Sc%C3%A8ne.ogg",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Tchaikovsky_Swan_Lake_Op.20_No.10._Sc%C3%A8ne.ogg",
+    "modificaciones": "Recorte, normalización de volumen, fundidos breves y conversión MP3."
+  },
+  {
+    "id": "compositor-10",
+    "compositor": "Brahms",
+    "obra": "Danza húngara n.º 5",
+    "archivo": "fragmentos/10-brahms.mp3",
+    "interprete": "Fulda Symphonic Orchestra / Simon Schindler / Johannes Volker Schmidt",
+    "licencia": "EFF OAL 1.0",
+    "licencia_url": "https://commons.wikimedia.org/wiki/File:Johannes_Brahms_-_Ungarischer_Tanz_5_g-moll.ogg",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Johannes_Brahms_-_Ungarischer_Tanz_5_g-moll.ogg",
+    "modificaciones": "Recorte, normalización de volumen, fundidos breves y conversión MP3."
+  },
+  {
+    "id": "compositor-11",
+    "compositor": "Bizet",
+    "obra": "Habanera",
+    "archivo": "fragmentos/11-bizet.mp3",
+    "interprete": "Pracchia-78 (síntesis)",
+    "licencia": "Dominio público por cesión",
+    "licencia_url": "https://commons.wikimedia.org/wiki/File:Habanera.ogg",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Habanera.ogg",
+    "modificaciones": "Recorte, normalización de volumen, fundidos breves y conversión MP3."
+  },
+  {
+    "id": "compositor-12",
+    "compositor": "Grieg",
+    "obra": "En la gruta del rey de la montaña",
+    "archivo": "fragmentos/12-grieg.mp3",
+    "interprete": "Czech National Symphony Orchestra / Musopen",
+    "licencia": "Dominio público por cesión",
+    "licencia_url": "https://commons.wikimedia.org/wiki/File:Musopen_-_In_the_Hall_Of_The_Mountain_King.ogg",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Musopen_-_In_the_Hall_Of_The_Mountain_King.ogg",
+    "modificaciones": "Recorte, normalización de volumen, fundidos breves y conversión MP3."
+  },
+  {
+    "id": "compositor-13",
+    "compositor": "Verdi",
+    "obra": "Va, pensiero",
+    "archivo": "fragmentos/13-verdi.mp3",
+    "interprete": "ICBSA / Grammofono, IT-DDS0000050242000100",
+    "licencia": "CC BY-SA 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "fuente": "https://commons.wikimedia.org/wiki/File:ICBSA_Verdi_-_Nabucco%2C_Va_pensiero.ogg",
+    "modificaciones": "Recorte, normalización de volumen, fundidos breves y conversión MP3."
+  },
+  {
+    "id": "compositor-14",
+    "compositor": "Saint-Saëns",
+    "obra": "El cisne",
+    "archivo": "fragmentos/14-saint-saens.mp3",
+    "interprete": "Matilda Colliard / Stefano Ligoratti / Classica Viva",
+    "licencia": "CC BY 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Camille_Saint-Sa%C3%ABns_-_Le_Cygne_%28No._13%29_-_Matilda_Colliard_and_Stefano_Ligoratti.ogg",
+    "modificaciones": "Recorte, normalización de volumen, fundidos breves y conversión MP3."
+  },
+  {
+    "id": "compositor-15",
+    "compositor": "Rimski-Kórsakov",
+    "obra": "El vuelo del moscardón",
+    "archivo": "fragmentos/15-rimski-korsakov.mp3",
+    "interprete": "Neal y Nancy O’Doan; arreglo Russel Warner",
+    "licencia": "CC BY-SA 2.0",
+    "licencia_url": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Nikolai_Rimsky-Korsakov_-_Bumblebee.ogg",
+    "modificaciones": "Recorte, normalización de volumen, fundidos breves y conversión MP3."
+  },
+  {
+    "id": "compositor-16",
+    "compositor": "Debussy",
+    "obra": "Claro de luna",
+    "archivo": "fragmentos/16-debussy.mp3",
+    "interprete": "Laurens Goedhart",
+    "licencia": "CC BY 3.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/3.0/",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Clair_de_lune_%28Claude_Debussy%29_Suite_bergamasque.ogg",
+    "modificaciones": "Recorte, normalización de volumen, fundidos breves y conversión MP3."
+  },
+  {
+    "id": "compositor-17",
+    "compositor": "Ravel",
+    "obra": "Bolero",
+    "archivo": "fragmentos/17-ravel.mp3",
+    "interprete": "Omega13a (síntesis MuseScore/MuseSounds)",
+    "licencia": "CC BY 4.0",
+    "licencia_url": "https://creativecommons.org/licenses/by/4.0/",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Bol%C3%A9ro_%E2%80%93_Maurice_Ravel.ogg",
+    "modificaciones": "Recorte, normalización de volumen, fundidos breves y conversión MP3."
+  },
+  {
+    "id": "compositor-19",
+    "compositor": "Holst",
+    "obra": "Marte",
+    "archivo": "fragmentos/19-holst.mp3",
+    "interprete": "Skidmore College Orchestra",
+    "licencia": "CC0 1.0",
+    "licencia_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "fuente": "https://commons.wikimedia.org/wiki/File:Holst%2C_The_Planets%2C_Op._32_-_I._Mars%2C_the_Bringer_of_War.ogg",
+    "modificaciones": "Recorte, normalización de volumen, fundidos breves y conversión MP3."
+  },
+  {
+    "id": "compositor-21",
+    "compositor": "Gershwin",
+    "obra": "Rhapsody in Blue",
+    "archivo": "fragmentos/21-gershwin.mp3",
+    "interprete": "Paul Whiteman Orchestra / George Gershwin (1924, según ficha)",
+    "licencia": "Grabación histórica; dominio público según ficha (EE. UU.)",
+    "licencia_url": "https://commons.wikimedia.org/wiki/File:1st_recording_of_Rhapsody_In_Blue_-_Paul_Whiteman_Orch._and_George_Gershwin_piano_%281924_version%29.ogg",
+    "fuente": "https://commons.wikimedia.org/wiki/File:1st_recording_of_Rhapsody_In_Blue_-_Paul_Whiteman_Orch._and_George_Gershwin_piano_%281924_version%29.ogg",
+    "modificaciones": "Recorte, normalización de volumen, fundidos breves y conversión MP3."
+  }
+]

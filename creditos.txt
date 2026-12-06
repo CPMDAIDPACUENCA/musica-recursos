@@ -1,0 +1,135 @@
+CRÉDITOS DE LOS FRAGMENTOS — PONTE A PRUEBA
+Cada fragmento se distribuye bajo las condiciones de su fuente, incluida la obligación de compartir igual cuando procede. Conservar estos créditos visibles en el blog.
+
+fragmentos/01-bach.mp3 — Bach: Badinerie
+European Archive / Musopen
+CC0 1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+https://commons.wikimedia.org/wiki/File:Bach%2C_Johann_Sebastian_-_Suite_No.2_in_B_Minor_-_X._Badinerie.ogg
+Recorte, normalización de volumen, fundidos breves y conversión MP3.
+
+fragmentos/02-vivaldi.mp3 — Vivaldi: El verano – Presto
+Modena Chamber Orchestra / Musopen (según ficha; etiqueta original difiere)
+PDM 1.0
+https://creativecommons.org/publicdomain/mark/1.0/
+https://commons.wikimedia.org/wiki/File:The_Modena_Chamber_Orchestra_-_Vivaldi%27s_Summer%2C_RV_315_-_III._Presto.ogg
+Recorte, normalización de volumen, fundidos breves y conversión MP3.
+
+fragmentos/03-handel.mp3 — Händel: Aleluya
+National Chorus of Korea / Yun Eui-jung (según ficha; etiqueta original difiere)
+CC BY 3.0
+https://creativecommons.org/licenses/by/3.0/
+https://commons.wikimedia.org/wiki/File:The_National_Chorus_of_Korea_-_Handel%27s_Messiah%2C_HWV_56_-_XLIV._Hallelujah.ogg
+Recorte, normalización de volumen, fundidos breves y conversión MP3.
+
+fragmentos/04-pachelbel.mp3 — Pachelbel: Canon
+Flopinot2012
+CC BY-SA 3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+https://commons.wikimedia.org/wiki/File:Canon_de_Pachelbel.ogg
+Recorte, normalización de volumen, fundidos breves y conversión MP3.
+
+fragmentos/05-mozart.mp3 — Mozart: Pequeña serenata nocturna
+Advent Chamber Orchestra / Roxanna Pavel Goldstein
+CC BY-SA 2.0
+https://creativecommons.org/licenses/by-sa/2.0/
+https://commons.wikimedia.org/wiki/File:Mozart_-_Eine_kleine_Nachtmusik_-_1._Allegro.ogg
+Recorte, normalización de volumen, fundidos breves y conversión MP3.
+
+fragmentos/06-beethoven.mp3 — Beethoven: Sinfonía n.º 9 – tema de la alegría
+Papalin
+CC BY-SA 3.0
+https://creativecommons.org/licenses/by-sa/3.0/
+https://commons.wikimedia.org/wiki/File:PMLP01607-Symphony_No.9%2C_Op.125_%28Beethoven%2C_Ludwig_van%29%2C_IV_Presto.ogg
+Recorte, normalización de volumen, fundidos breves y conversión MP3.
+
+fragmentos/07-chopin.mp3 — Chopin: Polonesa heroica
+Giorgi Latsabidze
+Dominio público por cesión
+https://commons.wikimedia.org/wiki/File:Chopin_-_Polonaise_Op._53.oga
+https://commons.wikimedia.org/wiki/File:Chopin_-_Polonaise_Op._53.oga
+Recorte, normalización de volumen, fundidos breves y conversión MP3.
+
+fragmentos/08-wagner.mp3 — Wagner: Cabalgata de las valquirias
+Ulm Philharmonic / James Allen Gähres
+EFF OAL 1.0
+https://commons.wikimedia.org/wiki/File:Richard_Wagner_-_The_Valkyrie_-_Ride_of_the_Valkyries.ogg
+https://commons.wikimedia.org/wiki/File:Richard_Wagner_-_The_Valkyrie_-_Ride_of_the_Valkyries.ogg
+Recorte, normalización de volumen, fundidos breves y conversión MP3.
+
+fragmentos/09-chaikovski.mp3 — Chaikovski: El lago de los cisnes
+London Philharmonic Orchestra / John Barbirolli (1933)
+Dominio público (grabación histórica, UE)
+https://commons.wikimedia.org/wiki/File:Tchaikovsky_Swan_Lake_Op.20_No.10._Sc%C3%A8ne.ogg
+https://commons.wikimedia.org/wiki/File:Tchaikovsky_Swan_Lake_Op.20_No.10._Sc%C3%A8ne.ogg
+Recorte, normalización de volumen, fundidos breves y conversión MP3.
+
+fragmentos/10-brahms.mp3 — Brahms: Danza húngara n.º 5
+Fulda Symphonic Orchestra / Simon Schindler / Johannes Volker Schmidt
+EFF OAL 1.0
+https://commons.wikimedia.org/wiki/File:Johannes_Brahms_-_Ungarischer_Tanz_5_g-moll.ogg
+https://commons.wikimedia.org/wiki/File:Johannes_Brahms_-_Ungarischer_Tanz_5_g-moll.ogg
+Recorte, normalización de volumen, fundidos breves y conversión MP3.
+
+fragmentos/11-bizet.mp3 — Bizet: Habanera
+Pracchia-78 (síntesis)
+Dominio público por cesión
+https://commons.wikimedia.org/wiki/File:Habanera.ogg
+https://commons.wikimedia.org/wiki/File:Habanera.ogg
+Recorte, normalización de volumen, fundidos breves y conversión MP3.
+
+fragmentos/12-grieg.mp3 — Grieg: En la gruta del rey de la montaña
+Czech National Symphony Orchestra / Musopen
+Dominio público por cesión
+https://commons.wikimedia.org/wiki/File:Musopen_-_In_the_Hall_Of_The_Mountain_King.ogg
+https://commons.wikimedia.org/wiki/File:Musopen_-_In_the_Hall_Of_The_Mountain_King.ogg
+Recorte, normalización de volumen, fundidos breves y conversión MP3.
+
+fragmentos/13-verdi.mp3 — Verdi: Va, pensiero
+ICBSA / Grammofono, IT-DDS0000050242000100
+CC BY-SA 4.0
+https://creativecommons.org/licenses/by-sa/4.0/
+https://commons.wikimedia.org/wiki/File:ICBSA_Verdi_-_Nabucco%2C_Va_pensiero.ogg
+Recorte, normalización de volumen, fundidos breves y conversión MP3.
+
+fragmentos/14-saint-saens.mp3 — Saint-Saëns: El cisne
+Matilda Colliard / Stefano Ligoratti / Classica Viva
+CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/wiki/File:Camille_Saint-Sa%C3%ABns_-_Le_Cygne_%28No._13%29_-_Matilda_Colliard_and_Stefano_Ligoratti.ogg
+Recorte, normalización de volumen, fundidos breves y conversión MP3.
+
+fragmentos/15-rimski-korsakov.mp3 — Rimski-Kórsakov: El vuelo del moscardón
+Neal y Nancy O’Doan; arreglo Russel Warner
+CC BY-SA 2.0
+https://creativecommons.org/licenses/by-sa/2.0/
+https://commons.wikimedia.org/wiki/File:Nikolai_Rimsky-Korsakov_-_Bumblebee.ogg
+Recorte, normalización de volumen, fundidos breves y conversión MP3.
+
+fragmentos/16-debussy.mp3 — Debussy: Claro de luna
+Laurens Goedhart
+CC BY 3.0
+https://creativecommons.org/licenses/by/3.0/
+https://commons.wikimedia.org/wiki/File:Clair_de_lune_%28Claude_Debussy%29_Suite_bergamasque.ogg
+Recorte, normalización de volumen, fundidos breves y conversión MP3.
+
+fragmentos/17-ravel.mp3 — Ravel: Bolero
+Omega13a (síntesis MuseScore/MuseSounds)
+CC BY 4.0
+https://creativecommons.org/licenses/by/4.0/
+https://commons.wikimedia.org/wiki/File:Bol%C3%A9ro_%E2%80%93_Maurice_Ravel.ogg
+Recorte, normalización de volumen, fundidos breves y conversión MP3.
+
+fragmentos/19-holst.mp3 — Holst: Marte
+Skidmore College Orchestra
+CC0 1.0
+https://creativecommons.org/publicdomain/zero/1.0/
+https://commons.wikimedia.org/wiki/File:Holst%2C_The_Planets%2C_Op._32_-_I._Mars%2C_the_Bringer_of_War.ogg
+Recorte, normalización de volumen, fundidos breves y conversión MP3.
+
+fragmentos/21-gershwin.mp3 — Gershwin: Rhapsody in Blue
+Paul Whiteman Orchestra / George Gershwin (1924, según ficha)
+Grabación histórica; dominio público según ficha (EE. UU.)
+https://commons.wikimedia.org/wiki/File:1st_recording_of_Rhapsody_In_Blue_-_Paul_Whiteman_Orch._and_George_Gershwin_piano_%281924_version%29.ogg
+https://commons.wikimedia.org/wiki/File:1st_recording_of_Rhapsody_In_Blue_-_Paul_Whiteman_Orch._and_George_Gershwin_piano_%281924_version%29.ogg
+Recorte, normalización de volumen, fundidos breves y conversión MP3.
